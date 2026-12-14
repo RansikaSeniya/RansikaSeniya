@@ -62,7 +62,7 @@ export default Ransika;
 
 <p align="center">
   <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,sass,js,react,nextjs,nodejs,npm,ts,java,cs,php,laravel,mysql,postgres,git,github,idea,redux,vscode,visualstudio,figma,postman&theme=dark&perline=13"/>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,sass,js,react,nextjs,nodejs,npm,ts,java,cs,php,laravel,firebase,mysql,postgres,git,github,idea,redux,vscode,visualstudio,figma,postman&theme=dark&perline=13"/>
  </a>
 </p>
 
@@ -70,6 +70,13 @@ export default Ransika;
 <p align="center"> <br>
   <a href="https://skillicons.dev">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,bootstrap,tailwind,&theme=dark&perline=13"/>
+ </a>
+</p>
+
+ ### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Software_Tools.gif?raw=true" width = 50px>  </picture> Backend Technologies
+ <p align="center"> <br>
+  <a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=java,php,laravel,firebase&theme=dark&perline=13"/>
  </a>
 </p>
 -----
